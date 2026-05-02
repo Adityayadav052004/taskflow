@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "/api"   // ✅ relative path for Railway
+  baseURL: "/api"   
 });
 
 API.interceptors.request.use((req) => {
