@@ -21,7 +21,9 @@ KEY FEATURES:
 • Task Assignment and Status Tracking
 • Dashboard for monitoring tasks and progress
 • Secure backend with protected routes
-• Fully deployed backend on Railway
+• Fully deployed backend on Render( Because project live link not working in browser after successfully deployed on railway)
+(https://taskflow-production-bac3.up.railway.app) - Not working
+
 
 --------------------------------------------------
 
@@ -29,7 +31,7 @@ TECH STACK:
 
 Frontend:
 - React (Vite)
-- Bootstrap (UI styling)
+- Tailwind (UI styling)
 
 Backend:
 - Node.js
@@ -42,7 +44,7 @@ Authentication:
 - JSON Web Tokens (JWT)
 
 Deployment:
-- Railway (Backend)
+- Render
 
 --------------------------------------------------
 
@@ -89,11 +91,9 @@ LOCAL SETUP INSTRUCTIONS:
 
 LIVE DEPLOYMENT:
 
-Backend URL:
-https://taskflow-production-bac3.up.railway.app
-
-Frontend:
-(Deployment in progress / can be added)
+Live URL:
+https://taskflow-huao.onrender.com 
+(Link is working in browser)
 
 --------------------------------------------------
 
